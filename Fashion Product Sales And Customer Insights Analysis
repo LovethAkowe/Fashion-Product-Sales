@@ -1,0 +1,83 @@
+Introduction
+
+This dashboard provides a comprehensive overview of fashion product performance across multiple dimensions. 
+It highlights customer preferences, pricing trends, and category contributions to total revenue. 
+The visuals summarize how colors, brands, categories, and seasons influence overall sales activity. 
+It also showcases the most preferred color and the best-selling category. The “Total Price” metric offers an instant snapshot of overall financial value generated. 
+Filters for category and brand allow for a more customized view of the data. Customer rating by color helps identify which shades resonate most with buyers. 
+Price comparison by brand offers insight into market positioning and pricing strength. Category-based price contribution reveals which products drive the highest revenue. 
+Seasonal popularity tracks shifts in demand over different periods. Average price by brand gives a broader understanding of value perception. 
+Gender-based sales distribution helps identify the target audience. Popularity score by category further defines product desirability. 
+Together, these visuals form a unified picture of customer behavior and product performance.
+
+Overall, the dashboard supports strategic decision-making across marketing, pricing, and inventory planning.
+
+Key Skills:
+
+1. Data collection and cleaning: The dataset was collected from Kaggle.
+
+2. Data Analysis: Extracting actionable insights from diverse datasets to identify patterns and trends.
+
+3. Customer Behavior Analysis: Understanding customer preferences and ratings to inform marketing strategies.
+
+4. Performance Benchmarking: Identifying top-performing brands and category for targeted interventions.
+
+Methodology
+
+Data Collection: Compiling sales data from multiple sources, including regions and product categories.
+Data Visualization: Creating an intuitive power BI dashboard to present key metrics and trends.
+Trend Analysis: Evaluating patterns in daily sales, customer ratings, and brand  performance.
+Observation
+
+Beige is the most preferred color, suggesting strong customer interest in neutral tones.
+
+Scarf is both the top-performing and most popular category, dominating sales and engagement.
+
+Mango leads in average price, indicating its premium market positioning.
+
+Customer ratings favor Beige and Black items, showing consistent positive feedback.
+
+Scarf, Thermal, and Sweater categories generate the highest total price contributions.
+
+Winter 2025 shows the highest popularity score, indicating strong seasonal demand.
+
+Unisex and women’s products slightly lead in gender-based sales distribution.
+
+Nike, Gucci, and Adidas show significant presence across the brand filter.
+
+Gloves and Coats appear strong in the price-by-category treemap.
+
+Several brands maintain mid-tier pricing, balancing affordability and value.
+
+ 
+
+Recommendation
+
+Increase inventory and marketing focus on Beige-colored items to maximize demand.
+
+Expand Scarf product lines, as data shows consistent dominance in popularity and revenue.
+
+Consider premium pricing strategies for strong brands like Mango and Uniqlo.
+
+Introduce more products in Black and Brown colors, based on high customer ratings.
+
+Strengthen promotional efforts during Winter seasons due to high shopping activity.
+
+Develop bundles for Thermal and Sweater categories to capitalize on seasonal demand.
+
+Improve visibility of categories with mid-range popularity, such as Gloves and Coats.
+
+Target both Unisex and Women segments through customized campaigns.
+
+Evaluate underperforming categories and consider redesigning or repositioning them.
+
+Use brand-level pricing insights to align competitive pricing and product strategy.
+
+ 
+
+Conclusion
+
+The dashboard provides a clear picture of customer preferences and market behavior. Neutral colors, especially Beige, dominate user interest. 
+Scarves stand out as the strongest category across all performance indicators. Brands like Mango and Uniqlo demonstrate high pricing power. 
+Seasonal demand patterns highlight Winter as a crucial sales period. Gender distribution shows a balanced customer base ideal for broad marketing. 
+Overall, the insights offer valuable direction for strategic planning in product, pricing, and marketing.
